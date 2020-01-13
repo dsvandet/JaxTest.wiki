@@ -6,6 +6,8 @@ Latex format:
 
 $e^x=y$.
 
+$$\int_{-\infty}^{\infty} e^t dt = ?$$
+
 MATHML format 
 
 <math xmlns="http://www.w3.org/1998/Math/MathML">
