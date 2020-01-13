@@ -2,7 +2,9 @@ Welcome to the JaxTest wiki!
 
 Testing some mathematics (with MathJax) 
 
-Latex format: $e^x=y$.
+Latex format: 
+
+$e^x=y$.
 
 MATHML format 
 
@@ -11,3 +13,9 @@ MATHML format
   <mo>+</mo> <mi>b</mi><mi>x</mi>
   <mo>+</mo> <mi>c</mi> <mo>=</mo> <mn>0</mn>
 </math>
+
+ASCIMath
+
+<p style="text-align:center">
+  `x = (-b +- sqrt(b^2-4ac))/(2a) .`
+</p>
